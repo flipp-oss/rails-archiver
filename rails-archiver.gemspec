@@ -1,8 +1,8 @@
 Gem::Specification.new do |s|
   s.name         = 'rails-archiver'
   s.require_paths = %w(. lib lib/rails-archiver)
-  s.version      = '0.3.0'
-  s.date         = '2025-05-22'
+  s.version      = '0.3.1'
+  s.date         = '2026-12-11'
   s.summary      = 'Fully archive a Rails model'
   s.description  = <<-EOF
   EOF
