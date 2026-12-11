@@ -9,7 +9,7 @@ Gem::Specification.new do |s|
   s.authors      = ['Daniel Orner']
   s.email        = 'daniel.orner@wishabi.com'
   s.files        = Dir["lib/**/*"] + %w(README.md CHANGELOG.md)
-  s.homepage     = 'https://github.com/dorner/rails-archiver'
+  s.homepage     = 'https://github.com/flipp-oss/rails-archiver'
   s.license = 'MIT'
 
   s.add_dependency 'rails', '>= 3.0'
