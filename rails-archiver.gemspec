@@ -8,7 +8,7 @@ Gem::Specification.new do |s|
   EOF
   s.authors      = ['Daniel Orner']
   s.email        = 'daniel.orner@wishabi.com'
-  s.files        = `git ls-files`.split($INPUT_RECORD_SEPARATOR)
+  s.files        = Dir["lib/**/*"] + %w(README.md CHANGELOG.md)
   s.homepage     = 'https://github.com/dorner/rails-archiver'
   s.license = 'MIT'
 
